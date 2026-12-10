@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Rich Children</title>
+<meta name="description" content="Rich Children: collect the cash, open 20 buildings, grow your city."><link rel="icon" href="icon.png">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#120d33;color:#fff;font:17px/1.6 "Trebuchet MS",system-ui,sans-serif}
+main{max-width:980px;margin:0 auto;padding:20px}
+.top{display:flex;justify-content:flex-end}button{background:none;border:2px solid #8a4dff;color:#fff;border-radius:20px;padding:8px 16px;font:inherit;cursor:pointer}button:focus-visible,a:focus-visible{outline:3px solid #ffcf3f;outline-offset:2px}
+.hero{display:flex;gap:36px;align-items:center;padding:32px 0 48px}.hero img{width:200px;border-radius:40px;border:4px solid #ffcf3f}
+h1{font-size:clamp(40px,8vw,68px);line-height:1;margin:0 0 14px;color:#ffcf3f}.hero p{margin:0 0 20px;font-size:20px;max-width:30em;color:#dcd4ff}
+.soon{display:inline-block;background:#1fa83a;border-radius:14px;padding:12px 22px;font-weight:bold}
+.pics{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.pics img{width:100%;display:block;border-radius:20px;border:3px solid #5a22d0}
+h2{font-size:28px;margin:48px 0 12px}ul{padding-left:22px;margin:0}li{margin:6px 0}
+footer{margin-top:56px;padding:22px 0;border-top:1px solid #3a2c7a}a{color:#ffcf3f}
+[lang=en] .tr,[lang=tr] .en{display:none}
+@media(max-width:640px){.hero{flex-direction:column;align-items:flex-start;gap:20px;padding-top:12px}.hero img{width:130px;border-radius:28px}.pics{grid-auto-flow:column;grid-template-columns:none;grid-auto-columns:68%;overflow-x:auto;padding-bottom:8px}}
+</style></head><body><main>
+<div class="top"><button id="b" type="button"></button></div>
+<section class="hero"><img src="icon.png" alt="Rich Children"><div><h1>Rich Children</h1>
+<p><span class="tr">Para dolu odaları boşalt, kasaya bozdur, yirmi binalık kendi şehrini kur.</span><span class="en">Clear rooms full of cash, sell it at the vault and build your own city of twenty buildings.</span></p>
+<span class="soon"><span class="tr">Yakında Google Play'de</span><span class="en">Coming soon to Google Play</span></span></div></section>
+<section class="pics"><img src="1.jpg" alt="Şehir haritası / City map"><img src="2.jpg" alt="Bina kartı / Building card"><img src="3.jpg" alt="Kara delik / Black hole"></section>
+<section><h2><span class="tr">Oyunda neler var?</span><span class="en">What's in the game?</span></h2>
+<ul class="tr"><li>Depodan Kraliyet Hazinesi'ne 20 bina</li><li>Karakterler, çantalar ve para toplayan evcil hayvanlar</li><li>Sen yokken biriken kiralar</li><li>Haftalık oyuncu sıralaması</li><li>8 dil</li></ul>
+<ul class="en"><li>20 buildings, from the Warehouse to the Royal Treasury</li><li>Characters, bags and pets that collect cash for you</li><li>Rent that builds up while you are away</li><li>Weekly player leaderboard</li><li>8 languages</li></ul></section>
+<footer><a href="gizlilik/"><span class="tr">Gizlilik politikası</span><span class="en">Privacy policy</span></a></footer>
+</main><script>
+var d=document.documentElement,b=document.getElementById("b");function s(l){d.lang=l;b.textContent=l=="tr"?"English":"Türkçe"}s((navigator.language||"").slice(0,2)=="tr"?"tr":"en");b.onclick=function(){s(d.lang=="tr"?"en":"tr")};
+</script></body></html>
